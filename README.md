@@ -47,7 +47,38 @@ See:
 2. JEAB article: [Hake, Donaldson, & Hyten](./References.md#hake-donaldson-hyten-1983).
 3. [Donaldson & Hyten, photo circa 1980](./Resources/ToydAndClom.jpg)
 
+# Tags
 
+Just for convenience I use (or am trying to use) a consistent set of tags to help keep track of problems, stuff yet to be done, etc.
+
+### De facto software engineering standard
+
+***`TODO:`, `FIXME:`, `HACK:`, `NOTE:`*** formatted with a trailing colon.
+
+Because this convention is shared across [Xcode](https://developer.apple.com/xcode/), [JetBrains IDEs](https://www.jetbrains.com/ides/) and command-line linters, it works seamlessly across Swift files, Bash scripts, Markdown docs, and configuration files—making it effortless to search with `grep` or `ripgrep` (`rg`).
+
+The Core Standard Tag Set
+
+|Tag|Purpose|Example|
+|---|---|---|
+|**`TODO:`**|Tasks, features, or improvements yet to be done.|`# TODO: Add Git LFS size check before archiving`|
+|**`FIXME:`**|Known bugs, broken logic, or edge cases that must be fixed.|`// FIXME: Crashes if repo name contains spaces`|
+|**`HACK:`**|Temporary workarounds or fragile code that needs refactoring.|`# HACK: Sleep 2s to avoid GitHub API rate limit`|
+|**`NOTE:`**|Important context, non-obvious behavior, or design decisions.|`// NOTE: Bare clones require --all for git bundle`|
+|**`XXX:`**|Critical warnings or severe architectural bottlenecks (less common, high visibility).|`# XXX: Do not run concurrently with backup_github.sh`|
+
+### Best Practices for `grep` & Cross-Tool Compatibility
+
+- **Always include the colon (`:`):** Writing `TODO:` instead of just `TODO` prevents false positives when searching (for example, matching the English word "todo" in documentation or variable names like `todoList`).
+- **Keep it uppercase:** Standardizing on all-caps lets you run case-sensitive searches (`rg "TODO:|FIXME:"`) with zero noise.
+- **Include ownership or ticket context (Optional):** If working with a team or tracking issues, put metadata in parentheses before the colon: `TODO(username):` or `TODO(#14):`. Xcode and most modern editors still parse this cleanly.
+- **Works in any comment syntax:** Whether you use `//` (Swift, JS, C), `#` (Bash, Python, YAML), or `<!-- -->` (Markdown/HTML), searching for the tag + colon finds them all in one pass. For example in terminal the bash/zsh command line:
+    
+    bash
+    
+    ```
+    grep -rnE '[[:<:]](TODO|FIXME|HACK|XXX):' .
+    ```
 # Documentation
 ### Navigation
 
