@@ -50,7 +50,6 @@ See:
 # Tags
 
 Just for convenience I use (or am trying to use) a consistent set of tags to help keep track of problems, stuff yet to be done, etc.
-
 ### De facto software engineering standard
 
 ***`TODO:`, `FIXME:`, `HACK:`, `NOTE:`*** formatted with a trailing colon.
