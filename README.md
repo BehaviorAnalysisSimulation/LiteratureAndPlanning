@@ -66,15 +66,7 @@ The Core Standard Tag Set
 |**`NOTE:`**|Important context, non-obvious behavior, or design decisions.|`// NOTE: Bare clones require --all for git bundle`|
 |**`XXX:`**|Critical warnings or severe architectural bottlenecks (less common, high visibility).|`# XXX: Do not run concurrently with backup_github.sh`|
 
-### Best Practices for `grep` & Cross-Tool Compatibility
-
-- **Always include the colon (`:`):** Writing `TODO:` instead of just `TODO` prevents false positives when searching (for example, matching the English word "todo" in documentation or variable names like `todoList`).
-- **Keep it uppercase:** Standardizing on all-caps lets you run case-sensitive searches (`rg "TODO:|FIXME:"`) with zero noise.
-- **Include ownership or ticket context (Optional):** If working with a team or tracking issues, put metadata in parentheses before the colon: `TODO(username):` or `TODO(#14):`. Xcode and most modern editors still parse this cleanly.
-- **Works in any comment syntax:** Whether you use `//` (Swift, JS, C), `#` (Bash, Python, YAML), or `<!-- -->` (Markdown/HTML), searching for the tag + colon finds them all in one pass. For example in terminal the bash/zsh command line:
-    
-    bash
-    
+Example `grep` search in terminal on the bash/zsh command line:
     ```
     grep -rnE '[[:<:]](TODO|FIXME|HACK|XXX):' .
     ```
