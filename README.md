@@ -49,14 +49,9 @@ See:
 
 # Tags
 
-Just for convenience I use (or am trying to use) a consistent set of tags to help keep track of problems, stuff yet to be done, etc.
-### De facto software engineering standard
+Just for convenience I use (or am trying to use) a consistent set of tags to help keep track of problems, stuff yet to be done, etc. Note the trailing colon on each tag.
 
-***`TODO:`, `FIXME:`, `HACK:`, `NOTE:`*** formatted with a trailing colon.
-
-Because this convention is shared across [Xcode](https://developer.apple.com/xcode/), [JetBrains IDEs](https://www.jetbrains.com/ides/) and command-line linters, it works seamlessly across Swift files, Bash scripts, Markdown docs, and configuration files—making it effortless to search with `grep` or `ripgrep` (`rg`).
-
-The Core Standard Tag Set
+Because this convention is shared across [Xcode](https://developer.apple.com/xcode/), [JetBrains IDEs](https://www.jetbrains.com/ides/) and command-line linters, it works seamlessly across Swift files, Bash scripts, Markdown docs, and configuration files—making it effortless to search with `grep`.
 
 |Tag|Purpose|Example|
 |---|---|---|
