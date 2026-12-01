@@ -66,10 +66,10 @@ The Core Standard Tag Set
 |**`NOTE:`**|Important context, non-obvious behavior, or design decisions.|`// NOTE: Bare clones require --all for git bundle`|
 |**`XXX:`**|Critical warnings or severe architectural bottlenecks (less common, high visibility).|`# XXX: Do not run concurrently with backup_github.sh`|
 
-Example `grep` search in terminal on the bash/zsh command line:
+Example `grep` search to find all such tags in the terminal on the bash/zsh command line:
 
 ```
-grep -rnE '[[:<:]](TODO|FIXME|HACK|XXX):'
+grep -rnE '[[:<:]](TODO|FIXME|HACK|NOTE|XXX):'
 ```
 
 
