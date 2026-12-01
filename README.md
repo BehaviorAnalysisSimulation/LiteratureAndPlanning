@@ -68,7 +68,7 @@ The Core Standard Tag Set
 
 Example `grep` search in terminal on the bash/zsh command line:
 ```
- grep -rnE '[[:<:]](TODO|FIXME|HACK|XXX):'
+grep -rnE '[[:<:]](TODO|FIXME|HACK|XXX):'
 ```
 
 
