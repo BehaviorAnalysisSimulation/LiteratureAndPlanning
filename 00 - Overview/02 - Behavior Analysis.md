@@ -33,6 +33,8 @@ That is, the ***neurological facts*** are not in and of themselves of interest. 
 
 ##### John Donahoe, et al.
 
+**TODO:** Move this stuff to a SelNet timeline: all articles I can find related to SelNet in at least JEAB and Behavioural Processes, in order. These will be the experiments to replicate first using the simulator.
+
 The earliest references to biological behaviorism within behavior analysis literature seem to be in the work of Donahoe, et al. The initial simulations in this project will be based on this literature (and additional works by some of these authors):
 
 1. [Donahoe, Crowley, Millard, and Stickney (1982)](../References.md#donahoe-crowley-millard-stickney-1982). *A unified principle of reinforcement: Some implications for matching.* Defines the basic behavior change mechanism of Donahoe's biobehavioral approach, and the operation of the selection network (SelNet). **See:** [***ANNOTATIONS***](../Annotations/Donahoe,%20Crowley,%20Millard,%20and%20Stickney%20(1982).md)
