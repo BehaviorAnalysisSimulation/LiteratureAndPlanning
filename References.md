@@ -49,7 +49,7 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 2. [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
 <a name="donahoe-palmer-1994"></a>
-**Donahoe, J. W., Palmer, D. C. (1994)**. *Complex human behavior*. Boston: Allyn & Bacon. https://www.amazon.com/dp/1737499207
+**Donahoe, J. W., Palmer, D. C. (1994)**. *Learning and Complex Behavior*. Boston: Allyn & Bacon. https://www.amazon.com/dp/1737499207
 1. [***ANNNOTATIONS***](./Annotations/Donahoe%20and%20Palmer%20(1994).md)
 2. [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
