@@ -79,7 +79,7 @@ An oldie. Knew the editors, plus authors of *Chapter 6: SOCIAL RELATIONS AND SOC
 1. Need examples of experiments from an interbehavioral approach. 
 2. How does it differ from JEAB style research? Apparently there is literature out there, but I have not gone looking yet, and much of it may be in Spanish (the Mexican/Burgos connection).
 
-### Experimentation Differences (LLM Quote)
+### LLM: Experimentation Differences
 
 From the end of a long conversation. I have not investigated any of this but it sounds reasonable. Emphasis mine:
 
