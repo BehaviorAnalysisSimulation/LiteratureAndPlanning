@@ -23,6 +23,9 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 <a name="burgos-1997"></a>
 **Burgos, J. E. (1997)**. Evolving artificial neural networks in Pavlovian environments. In J. W. Donahoe & V. Packard Dorsel (Eds.), _Neural-network models of cognition_ (pp. 58–81). North-Holland. https://www.amazon.com/dp/0444819312
 
+<a name="burgos-garcia-leal-2015"></a>
+**Burgos, J. E., & García-Leal, Ó (2015)**. Autoshaped choice in artificial neural networks: Implications for behavioral economics and neuroeconomics. *Behavioural Processes*, 114, 63-71. https://www.sciencedirect.com/science/article/abs/pii/S0376635715000388?via%3Dihub
+
 <a name="catania-2013"></a>
 **Catania, A. C., (2013)**. *Learning, 5th Edition*. Sloan Publishing. https://www.amazon.com/Learning-5th-Charles-Catania/dp/1597380237/
 
