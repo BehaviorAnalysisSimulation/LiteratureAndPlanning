@@ -2,7 +2,7 @@
 
 ### The Project
 
-The purpose of the overall project is to develop virtual "insilico-organisms" that behave in accord with the observations of behavior analysis as documented in Skinner's work, **JEAB**, JABA, JVB, JOBM, etc.  
+The purpose of the overall project is to develop virtual [in silico organisms](https://en.wikipedia.org/wiki/In_silico) that behave in accord with the observations of behavior analysis as documented in Skinner's work, **JEAB**, JABA, JVB, JOBM, etc.  
 
 This organism could ultimately be used to test "what if" behavioral scenarios as a cheap, fast, convenient way to test out behavior analytic ideas, procedures, etc. It could also be used in teaching and training. 
 
