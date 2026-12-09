@@ -25,6 +25,8 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 
 <a name="burgos-garcia-leal-2015"></a>
 **Burgos, J. E., & García-Leal, Ó (2015)**. Autoshaped choice in artificial neural networks: Implications for behavioral economics and neuroeconomics. *Behavioural Processes*, 114, 63-71. https://www.sciencedirect.com/science/article/abs/pii/S0376635715000388?via%3Dihub
+1. [***ANNOTATIONS***](./Annotations/Burgos%20and%20García-Leal%20(2015).md)
+2. [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
 <a name="catania-2013"></a>
 **Catania, A. C., (2013)**. *Learning, 5th Edition*. Sloan Publishing. https://www.amazon.com/Learning-5th-Charles-Catania/dp/1597380237/
