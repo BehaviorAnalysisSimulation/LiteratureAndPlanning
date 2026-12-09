@@ -135,6 +135,9 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 <a name="nevin-mandel-atak-1983"></a>
 **Nevin, J. A., Mandell, C., & Atak, J. R. (1983)**. The analysis of behavioral momentum. *JEAB, 39*(1), 49–59. https://onlinelibrary.wiley.com/doi/10.1901/jeab.1983.39-49
 
+<a name="picker-poling-1982"></a>
+**Picker, M. and Poling, A. (1982)**, Choice as a dependent measure in autoshaping: sensitivity to frequency and duration of food presentation. *Journal of the Experimental Analysis of Behavior*, 37: 393-406. [https://doi.org/10.1901/jeab.1982.37-393](https://doi.org/10.1901/jeab.1982.37-393)
+
 <a name="rasmussen-clay-pierce-cheney-2022"></a>
 **Rasmussen, E. B., Clay, C. J., Pierce, W. D., Cheney, C. D. (2002)**. *Behavior Analysis and Learning: A Biobehavioral Approach International Student Edition*. Routledge. https://www.amazon.com/Behavior-Analysis-Learning-Biobehavioral-Approach-ebook/dp/B0CTBFZ3NP/
 - [**ANNOTATIONS**](./Annotations/Rasmussen,%20Clay,%20Pierce,%20and%20Cheney%20(2022).md)
