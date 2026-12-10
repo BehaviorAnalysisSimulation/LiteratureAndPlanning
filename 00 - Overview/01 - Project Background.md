@@ -54,6 +54,7 @@ This seems to be a good to to start over.
 ---
 ---
 # Also see
+- [SelNet](../SelNet.md)
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](../References.md)
 ---
