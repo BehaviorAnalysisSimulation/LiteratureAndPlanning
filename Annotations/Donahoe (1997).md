@@ -41,7 +41,7 @@ If you read nothing else in this book, read this first chapter.
 ------
 ------
 # Also see
-
+- [SelNet](../SelNet.md)
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](../References.md)
 
