@@ -1,6 +1,12 @@
 # SelNet (TODO:)
 
+Donahoe, Burgos, and others, use a simulation model referred to by various names at various times in various contexts. Somewhere along the line this model was referred to as "SelNet", short for "selectionist neural network". In later works José Burgos refers to it as the "Diffuse Discrepancy Model" (DDM) *(in a book he is writing)*. I'll stick with SelNet, at least for now.
 
+For detailed discussion of SelNet, see:
+- [Donahoe, Burgos, and Palmer (1993)](./References.md#donahoe-burgos-palmer-1993).
+
+The following diagram started out mostly as a means of getting a fuller picture of the neural structure on which the work of Donahoe, et al., is based. It is LLM generated, and provides a link to instructions modifying and regenerating the diagram:
+- [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
 
 # Timeline
