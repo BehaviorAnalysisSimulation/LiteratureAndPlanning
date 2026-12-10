@@ -33,7 +33,7 @@ May have to skip forward eleven years: [Donahoe, Burgos, and Palmer (1993)](../R
 ------
 ------
 # Also see
-
+- [SelNet](../SelNet.md)
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](../References.md)
 
