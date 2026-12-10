@@ -107,7 +107,7 @@ The non-code version of a liberal "open source". See [LICENSE](./LICENSE.md).
 ---
 ---
 # Also see
-- [SelNet](../SelNet.md)
+- [SelNet](./SelNet.md)
 - [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](./References.md)
 ---
