@@ -23,7 +23,7 @@
 ------
 ------
 # Also see
-
+- [SelNet](../SelNet.md)
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](../References.md)
 
