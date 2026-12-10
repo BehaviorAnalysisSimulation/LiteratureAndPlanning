@@ -24,6 +24,7 @@ Several years ago (2017?), as my first attempt at coding a SelNet experiment, I 
 ---
 ---
 # Also see
+- [SelNet](../SelNet.md)
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 - [References](../References.md)
 ---
