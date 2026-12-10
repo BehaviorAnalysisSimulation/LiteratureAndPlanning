@@ -25,6 +25,9 @@ For instructions on how to modify and regenerate the diagram in [Claude.ai](http
   - Input units stand for sensory receptors, including the unconditioned-stimulus input; 
   - output units stand for the response.
 
+Also see:
+- [SelNet](../SelNet.md)
+
 The architecture is drawn as one overview and four focused diagrams, each laid out top to bottom. Each diagram is set to render at full size (`useMaxWidth: false`) instead of shrinking to fit the page; wide diagrams scroll sideways rather than shrink.
 
 ### 1. Overview
