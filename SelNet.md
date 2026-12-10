@@ -1,5 +1,7 @@
 # SelNet (TODO:)
 
+### Simulation Model
+
 Donahoe, Burgos, and others, use a simulation model referred to by various names at various times in various contexts. Somewhere along the line this model was referred to as "SelNet", short for "selectionist neural network". In later works José Burgos refers to it as the "Diffuse Discrepancy Model" (DDM) *(in a book he is writing)*. I'll stick with SelNet, at least for now.
 
 For detailed discussion of SelNet, see:
@@ -8,6 +10,13 @@ For detailed discussion of SelNet, see:
 The following diagram started out mostly as a means of getting a fuller picture of the neural structure on which the work of Donahoe, et al., is based. It is LLM generated, and provides a link to instructions modifying and regenerating the diagram:
 - [Neural Architecture Reference Diagram](./Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
+### In silico neuraxis
+
+SelNet is a very limited model, deliberately. According to email conversations with José Burgos (circa 2015), the intent was to create SelNet variants that were as simple as possible to demonstrate the phenomenon of interest. Complexity not necessary for the demonstration would make analysis very difficult, if not impossible. 
+
+SelNet is the first stage in the development of an [in silico](https://en.wikipedia.org/wiki/In_silico) organism. It is the root of a digital disembodied [neuraxis](https://en.wikipedia.org/wiki/Neuraxis) (axis of the central nervous system), which will be evolved and added to in stages throughout the course of this project. Eventually the hope is that it will be embodied in virtual organisms in virtual reality, or perhaps even in physical robots.
+
+For now, SelNet will be the focus, and the foil for development of the full experimental system.
 
 # Timeline
 
