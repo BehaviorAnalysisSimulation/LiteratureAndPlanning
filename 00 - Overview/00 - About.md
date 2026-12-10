@@ -47,11 +47,11 @@ The simulation architecture will have to be heuristic, and not just heuristic, b
 
 It should be possible to produce a simulated organism that behaves in accordance with behavior analysis using only principled heuristic neuro-simulations that are justified as critical "load bearing" processes. It should be doable on affordable hardware with the proper vendor supplied low-level software facilities, such as the Apple silicon ecosystem using the Swift programming language.
 
-***The real trick is to figure out what those load bearing structures and function are.***
+***The real trick is to figure out what those load bearing structures and function are.*** Try the following converstation thread. Note that if you are logged into an AI that you have previously used, your previous conversations with that LLM may affect the responses of these prompts. 
 
 ### 1. SelNet as a starting point
 
-For example, try this prompt with your favorite AI *(Google AI Mode generally does a pretty good job)*:
+For example, try this prompt with your favorite AI:
 
 ***`Critique the limitations of the Donahoe SelNet model in simulating the real-world observations of behavior analysis, especially as documented in JEAB and JABA`***
 
