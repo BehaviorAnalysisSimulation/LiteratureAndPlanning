@@ -35,9 +35,8 @@ That is, the ***neurological facts*** are not in and of themselves of interest. 
 
 The earliest references to biological behaviorism within behavior analysis literature seem to be in the work of Donahoe, Burgos, et al. The initial simulations in this project will be based on this literature, which is based on the notion of a unified reinforcement principle, and their selectionist neural network simulations.
 
-See: [SelNet](../Selnet.md) for more detail.
-
-This diagram started out mostly as a means of getting a fuller picture of the neural structure on which the work of Donahoe, et al., is based. It is LLM generated, and provides a link to instructions modifying and regenerating the diagram:
+**See:** 
+- [SelNet](../SelNet.md) *(selectionist neural network)*
 - [Neural Architecture Reference Diagram](../Diagrams/NeuralArchitecture/neural_architecture_reference.md)
 
 ### Rasmussen, et al.
