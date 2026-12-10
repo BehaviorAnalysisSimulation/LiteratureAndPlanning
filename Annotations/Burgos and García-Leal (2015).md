@@ -11,7 +11,7 @@ Experimental demonstration of autoshaping using a very simple version of the Sel
 For more information on the neural net itself, see:
 - [SelNet](../SelNet.md)
 
-Both the original pigeon experiment and the SelNet experiment used the same procedure. From the intro to Burgos and García-Leal (emphasis mine).
+Both the original pigeon experiment and the [SelNet](../SelNet.md) experiment used the same procedure. From the intro to Burgos and García-Leal (emphasis mine).
 
 >In their ***basic*** procedure, they used an autoshaping arrangement for baseline training, where pigeons received randomly intermixed trials of two keylight colors X and Y (e.g., red and yellow), separately paired with food (grain access) in a forward-delay manner, independently of responding. Fifty-percent of X trials and 100% of Y trials was paired with food. Then, pigeons received choice tests where X and Y were presented concurrently and unreinforced. Pigeons tended to choose Y more frequently.
 
