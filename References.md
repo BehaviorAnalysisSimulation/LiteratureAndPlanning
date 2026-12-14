@@ -183,6 +183,28 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 <a name="timberlake-lucas-1989"></a>
 **Timberlake, W., & Lucas, G. A. (1989)**. Behavior systems and learning. In S. B. Klein & R. R. Mowrer (Eds.), *Contemporary Learning Theories*. Erlbaum. https://www.amazon.com/Contemporary-Learning-Theories-Instrumental-Conditioning/dp/0898599156/
 
+<a name="turing-1948-scannedreport"></a>
+**Turing, A. M. (1948) *scanned*.** _Intelligent machinery_ (Report). National Physical Laboratory. https://www.npl.co.uk/getattachment/84156b8e-1b00-45b7-9f5e-3179cfa458c5/80916595-Intelligent-Machinery.pdf
+1. This is a scan of Turing's original report. Just barely legible, but interesting. See Turing (1969), below, for a legible version.
+
+<a name="turing-1950"></a>
+**Turing, A. M. (1950).** Computing machinery and intelligence. _Mind_, _59_(236), 433–460. [https://doi.org/10.1093/mind/LIX.236.433](https://doi.org/10.1093/mind/LIX.236.433)
+1. "Imitation Game": the Turing test.
+2. Not interested in "intelligence" or "thinking"
+3. Focus:
+	1. "laws of behavior", e.g., guiding behavior change, such as reinforcement and punishment, 
+	2. vs "laws of conduct", e.g., rule governed behavior.
+
+<a name="turing-1969"></a>
+**Turing, A. M. (1969).** Intelligent machinery. In B. Meltzer & D. Michie (Eds.), _Machine intelligence 5_ (pp. 3–23). Edinburgh University Press. **(Original work written 1948)** https://dn790006.ca.archive.org/0/items/turing1948/turing1948_text.pdf
+1. Legible re-typing of Turing (1948), above.
+2. Selectionism? From the abstract: "It is pointed out that the potentialities of the human 
+intelligence can only be realized if suitable education is provided. The 
+investigation mainly centres round an analogous teaching process applied 
+to machines. The idea of an unorganized machine is defined, and it is suggested 
+that the infant human cortex is of this nature. Simple examples of such 
+machines are given, and their education by means of rewards and punishments is discussed."
+
 <a name="w3c-2015"></a>
 **World Wide Web Consortium (2015)**. State chart XML (SCXML): State machine notation for control abstraction (W3C Recommendation). https://www.w3.org/TR/scxml/
 
