@@ -183,7 +183,7 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 <a name="timberlake-lucas-1989"></a>
 **Timberlake, W., & Lucas, G. A. (1989)**. Behavior systems and learning. In S. B. Klein & R. R. Mowrer (Eds.), *Contemporary Learning Theories*. Erlbaum. https://www.amazon.com/Contemporary-Learning-Theories-Instrumental-Conditioning/dp/0898599156/
 
-<a name="turing-1948-scannedreport"></a>
+<a name="turing-1948-scanned"></a>
 **Turing, A. M. (1948) *(scanned)*.** _Intelligent machinery_ (Report). National Physical Laboratory. https://www.npl.co.uk/getattachment/84156b8e-1b00-45b7-9f5e-3179cfa458c5/80916595-Intelligent-Machinery.pdf
 1. This is a scan of Turing's original report. Just barely legible, but interesting. See [Turing (1969)](./References.md#turing-1969), below, for a legible version.
 
