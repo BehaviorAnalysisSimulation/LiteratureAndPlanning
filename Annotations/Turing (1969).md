@@ -12,7 +12,7 @@ See section "The Path Not Taken", below.
 
 Alan Turing's work is part of the "pre-history" of the starting point of this project, [SelNet](../SelNet.md).
 
-Much of the paper is refutation of reasons for considering for a machine to show intelligent behavior. Turing argues that it is possible, and proposes means of doing so.
+Much of the paper is refutation of reasons for considering for a machine to be unable to show intelligent behavior. Turing argues that it is possible, and proposes means of doing so.
 
 # The Path Not Taken
 
