@@ -6,15 +6,29 @@
 
 *This is a republished (and legible) version of the original [Turing (1948)](../References.md#turing-1948-scanned) report to the UK National Physical Laboratory.*
 
+# Relevance
+
+See section "The Path Not Taken", below.
+
+Alan Turing's work is part of the "pre-history" of the starting point of this project, [SelNet](../SelNet.md).
+
 # The Path Not Taken
 
 **LLM:**, **TODO:** Includes unverified information from Claude requiring much reading.
 
 In Alan Turing's 1948 paper (reproduced as this 1969 paper), Turing talks about an "unorganized machine" as an analogy to the "infant human cortex". He talks about educating it "by means of rewards and punishments". Also see: [Turing (1950)](../References.md#turing-1950).
 
-There is no indication that Turing was familiar with Skinner's work, sadly. Turing himself never implemented any kind of simulation using "rewards and punishments" before his untimely death. The computer science landscape, in general, and artificial intelligence, in particular would likely look very different if he had.
+There is no indication that Turing was familiar with Skinner's work, sadly. Turing himself never implemented any kind of simulation using "rewards and punishments" before his untimely death. The computer science landscape, in general, and artificial intelligence, in particular would likely looked very different if he had.
 
 In previous years at the [UK's National Physical Laboratory (NPL)](https://www.npl.co.uk), Turing had designed [ACE (Automatic Computing Engine)](https://en.wikipedia.org/wiki/Automatic_Computing_Engine). It was never built, but NPL did build a smaller version of it. No production version was completed before his death. But, Turing's intent appears to have been to test out his notions on training using rewards and punishments on ACE, as you can see in this 1948 paper.
+
+# Glossary
+
+| Term                | Description                                                                         | Page(s) |
+| ------------------- | ----------------------------------------------------------------------------------- | ------- |
+| unorganized machine |                                                                                     |         |
+| ACE                 | Automatic Computing Engine: stored program computer designed by Alan Turing in 1945 |         |
+
 
 ------
 ------
