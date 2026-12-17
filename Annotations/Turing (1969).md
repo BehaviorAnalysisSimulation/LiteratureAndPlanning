@@ -4,7 +4,7 @@
 
 ---
 
-*This is a republished (and legible) version of the original [Turing (1948)](../References.md#turing-1948) report to the UK National Physical Laboratory.*
+*This is a republished (and legible) version of the original [Turing (1948)](../References.md#turing-1948-scanned) report to the UK National Physical Laboratory.*
 
 # The Path Not Taken
 
