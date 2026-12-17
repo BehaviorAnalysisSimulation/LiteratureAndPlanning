@@ -18,6 +18,10 @@ SelNet is the first stage in the development of an [in silico](https://en.wikipe
 
 For now, SelNet will be the focus, and the foil for development of the full experimental system.
 
+# Pre-History
+
+**TODO:** plot the line from Turing's work through to SelNet, starting with [Turing (1969)](./References.md#turing-1969) ***(work done in 1948)***.
+
 # Timeline
 
 List of publications directly related to the work of Donahoe, Burgos, and others, on simulation of biobehavioral processes. Calender ordered.
