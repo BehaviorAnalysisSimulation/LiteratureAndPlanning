@@ -14,7 +14,7 @@ In Alan Turing's 1948 paper (reproduced as this 1969 paper), Turing talks about 
 
 There is no indication that Turing was familiar with Skinner's work, sadly. Turing himself never implemented any kind of simulation using "rewards and punishments" before his untimely death. The computer science landscape, in general, and artificial intelligence, in particular would likely look very different if he had.
 
-In previous years at the UK's National Physical Laboratory (NPL), Turing had designed [ACE (Automatic Computing Engine)](https://en.wikipedia.org/wiki/Automatic_Computing_Engine). It was never built, but NPL did build a smaller version of it. No production version was completed before his death. But, Turing's intent appears to have been to test out his notions on training using rewards and punishments on ACE, as you can see in this 1948 paper.
+In previous years at the [UK's National Physical Laboratory (NPL)](https://www.npl.co.uk), Turing had designed [ACE (Automatic Computing Engine)](https://en.wikipedia.org/wiki/Automatic_Computing_Engine). It was never built, but NPL did build a smaller version of it. No production version was completed before his death. But, Turing's intent appears to have been to test out his notions on training using rewards and punishments on ACE, as you can see in this 1948 paper.
 
 ------
 ------
