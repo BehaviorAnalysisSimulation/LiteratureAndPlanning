@@ -12,6 +12,8 @@ See section "The Path Not Taken", below.
 
 Alan Turing's work is part of the "pre-history" of the starting point of this project, [SelNet](../SelNet.md).
 
+Much of the paper is refutation of reasons for considering for a machine to show intelligent behavior. Turing argues that it is possible, and proposes means of doing so.
+
 # The Path Not Taken
 
 **LLM:**, **TODO:** Includes unverified information from Claude requiring much reading.
@@ -24,10 +26,12 @@ In previous years at the [UK's National Physical Laboratory (NPL)](https://www.n
 
 # Glossary
 
-| Term                | Description                                                                         | Page(s) |
-| ------------------- | ----------------------------------------------------------------------------------- | ------- |
-| unorganized machine |                                                                                     |         |
-| ACE                 | Automatic Computing Engine: stored program computer designed by Alan Turing in 1945 |         |
+| Term                 | Description                                                                                                                                                                                                                                                                                                                                                           | Page(s) |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| unorganized machine  |                                                                                                                                                                                                                                                                                                                                                                       |         |
+| ACE                  | Automatic Computing Engine: stored program computer designed by Alan Turing in 1945                                                                                                                                                                                                                                                                                   |         |
+| discrete machinery   | A finite state machine. Machine with a finite number of discrete states, transitions among which are triggered by inputs. Contrast with "continuous machinery". Orthogonal to "controlling" vs "active".                                                                                                                                                              | 5       |
+| continuous machinery | "... continuous manifold, and the behaviour of the machine is described by a curve on this manifold." That is, a seamless space made up of every possible combination of a machine’s continuously varying physical quantities (such as voltages, shaft angles, pressures, or positions). Contrast with "discrete machinery". Orthogonal to "controlling" vs "active". | 5       |
 
 
 ------
