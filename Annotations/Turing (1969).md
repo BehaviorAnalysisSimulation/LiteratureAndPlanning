@@ -24,6 +24,12 @@ There is no indication that Turing was familiar with Skinner's work, sadly. Turi
 
 In previous years at the [UK's National Physical Laboratory (NPL)](https://www.npl.co.uk), Turing had designed [ACE (Automatic Computing Engine)](https://en.wikipedia.org/wiki/Automatic_Computing_Engine). It was never built, but NPL did build a smaller version of it. No production version was completed before his death. But, Turing's intent appears to have been to test out his notions on training using rewards and punishments on ACE, as you can see in this 1948 paper.
 
+One particularly interesting statement under the section titled "Experiments in organizing: pleasure-pain systems" (pg 17):
+
+>Pleasure interference has a tendency to fix the character, i.e., towards preventing it changing, whereas pain stimuli tend to disrupt the character, causing features which had become fixed to change, or to become again subject to random variation.
+
+"Reinforcement" tells the organism what to do. "Punishment" tells the organism what NOT to do, leaving the organism to discover what the appropriate behavior (if any) might be for the situation. Very Skinnerian.
+
 # Glossary
 
 | Term                | Description                                                                                                                                                                                                                                                          | Page(s) |
