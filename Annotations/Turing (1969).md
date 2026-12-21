@@ -16,8 +16,6 @@ Much of the paper is refutation of reasons for considering for a machine to be u
 
 # The Path Not Taken
 
-**LLM:**, **TODO:** Includes unverified information from Claude requiring much reading.
-
 In Alan Turing's 1948 paper (reproduced as this 1969 paper), Turing talks about an "unorganized machine" as an analogy to the "infant human cortex". He talks about educating it "by means of rewards and punishments". Also see: [Turing (1950)](../References.md#turing-1950).
 
 There is no indication that Turing was familiar with Skinner's work, sadly. Turing himself never implemented any kind of simulation using "rewards and punishments" before his untimely death. The computer science landscape, in general, and artificial intelligence, in particular would likely looked very different if he had.
