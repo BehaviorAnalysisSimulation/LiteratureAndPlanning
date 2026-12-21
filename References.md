@@ -196,7 +196,7 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 	2. vs "laws of conduct", e.g., rule governed behavior.
 
 <a name="turing-1969"></a>
-**Turing, A. M. (1969).** Intelligent machinery. In B. Meltzer & D. Michie (Eds.), _Machine intelligence 5_ (pp. 3–23). Edinburgh University Press. **(Original work written 1948)** https://dn790006.ca.archive.org/0/items/turing1948/turing1948_text.pdf
+**Turing, A. M. (1969).** Intelligent machinery. In B. Meltzer & D. Michie (Eds.), _Machine intelligence 5_ (pp. 3–23). Edinburgh University Press. **(Original work written 1948)** https://weightagnostic.github.io/papers/turing1948.pdf
 1. Legible re-typing of Turing (1948), above.
 2. Selectionism? From the abstract: "It is pointed out that the potentialities of the human intelligence can only be realized if suitable education is provided. The investigation mainly centres round an analogous teaching process applied to machines. The idea of an unorganized machine is defined, and it is suggested that the infant human cortex is of this nature. Simple examples of such machines are given, and their education by means of rewards and punishments is discussed."
 3. [***ANNOTATIONS***](./Annotations/Turing%20(1969).md)
