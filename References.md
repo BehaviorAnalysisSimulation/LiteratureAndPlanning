@@ -194,6 +194,7 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 3. Focus:
 	1. "laws of behavior", e.g., guiding behavior change, such as reinforcement and punishment, 
 	2. vs "laws of conduct", e.g., rule governed behavior.
+4. [***ANNOTATIONS***](./Annotations/Turing%20(1950).md)
 
 <a name="turing-1969"></a>
 **Turing, A. M. (1969).** Intelligent machinery. In B. Meltzer & D. Michie (Eds.), _Machine intelligence 5_ (pp. 3–23). Edinburgh University Press. **(Original work written 1948)** https://weightagnostic.github.io/papers/turing1948.pdf
