@@ -1,6 +1,6 @@
 # Annotations: Donahoe and Palmer (1994)
 
-[Citation](../References.md#donahoe-palmer-1994)
+[Citation](../References.md#donahoe-palmer-1994): Learning and Complex Behavior
 
 ---
 
