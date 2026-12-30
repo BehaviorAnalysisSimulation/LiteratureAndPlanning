@@ -180,7 +180,8 @@ No real pattern to the note taking. I sometimes take notes as I skim/read an art
 <a name="staddon-2016"></a>
 **Staddon, J. E. R. (2016)**. *Adaptive Behavior and Learning*. Cambridge University Press. https://www.amazon.com/dp/B01B1G7XWO
 
-**Sutton, R. S., and Barto, A. G. (2018)**. *Reinforcement learning: an introduction.* Bradford Books. https://www.amazon.com/Reinforcement-Learning-Introduction-Adaptive-Computation/dp/B08BSYL7R1
+<a name="sutton-barto-2018"></a>
+**Sutton, R. S., and Barto, A. G. (2018)**. *Reinforcement learning, second edition: an introduction.* Bradford Books. https://www.amazon.com/Reinforcement-Learning-Introduction-Adaptive-Computation/dp/B08BSYL7R1
 
 <a name="timberlake-lucas-1989"></a>
 **Timberlake, W., & Lucas, G. A. (1989)**. Behavior systems and learning. In S. B. Klein & R. R. Mowrer (Eds.), *Contemporary Learning Theories*. Erlbaum. https://www.amazon.com/Contemporary-Learning-Theories-Instrumental-Conditioning/dp/0898599156/
