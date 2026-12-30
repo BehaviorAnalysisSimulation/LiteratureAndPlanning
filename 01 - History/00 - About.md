@@ -12,11 +12,11 @@ This is my attempt to organize a few threads, dispel a few myths and misundersta
 
 Threads related to behavior analysis, selectionism.
 
-| Thread        | References                                         | Comments                                                   |
-| ------------- | -------------------------------------------------- | ---------------------------------------------------------- |
-| Behavioral    | Thorndike, Pavlov, Skinner, Kamin, Rescorla-Wagner | Laws of behavior, experiments, data.                       |
-| Computational | Turing, Klopf, Sutton and Barto                    | Reward/reinforcement learning                              |
-| Neural        | Hebb, then dopamine (???)                          | Structures and mechanisms underlying change and selection. |
+| Thread        | References                                                                                                                                                                    | Comments                                                   |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Behavioral    | Thorndike, Pavlov, Skinner, Kamin, Rescorla-Wagner                                                                                                                            | Laws of behavior, experiments, data.                       |
+| Computational | [Turing (1948/69)](../References.md#turing-1969)<br>[Turing (1950)](../References.md#turing-1950)<br>Klopf, <br>[Sutton and Barto (2018)](../References.md#sutton-barto-2018) | Reward/reinforcement learning                              |
+| Neural        | Hebb, then dopamine (???)                                                                                                                                                     | Structures and mechanisms underlying change and selection. |
 ```mermaid
 flowchart LR
     T["Thorndike 1898<br/>Law of effect"] --> S["Skinner 1938<br/>Operant analysis"]
