@@ -20,4 +20,4 @@ Notes the impossibility of providing rules to cover every eventuality, and argue
 
 Delves more deeply into "learning machines" starting with a blank slate with only a few unconditioned reflexes, and "educating" it using "rewards and punishment".
 
-As far as I know, this paper and Turing's 1948 paper are the first suggestions of using something that we would recognize as a behavioral approach in computing *(subject to change as I review the literature)*. This approach apparently died with Turing in 1954 and did not reappear for decades as cognitive psychology took over "intelligent machine" research.
+**TODO:** As far as I know, this paper and Turing's 1948 paper are the first suggestions of using something that we would recognize as a behavioral approach in computing *(subject to change as I review the literature)*. This approach apparently died with Turing in 1954 and did not reappear for decades as cognitive psychology took over "intelligent machine" research.
