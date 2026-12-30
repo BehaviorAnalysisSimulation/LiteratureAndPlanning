@@ -15,7 +15,7 @@ Threads related to behavior analysis, selectionism.
 | Thread        | References                                                                                                                                                                    | Comments                                                   |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | Behavioral    | Thorndike, Pavlov, Skinner, Kamin, Rescorla-Wagner                                                                                                                            | Laws of behavior, experiments, data.                       |
-| Computational | [Turing (1948/69)](../References.md#turing-1969)<br>[Turing (1950)](../References.md#turing-1950)<br>Klopf, <br>[Sutton and Barto (2018)](../References.md#sutton-barto-2018) | Reward/reinforcement learning                              |
+| Computational | [Turing (1948/69)](../References.md#turing-1969)<br>[Turing (1950)](../References.md#turing-1950)<br>Klopf, <br>[Sutton and Barto (2018)](../References.md#sutton-barto-2018) | Reward, punishment, and later, reinforcement learning      |
 | Neural        | Hebb, then dopamine (???)                                                                                                                                                     | Structures and mechanisms underlying change and selection. |
 ```mermaid
 flowchart LR
