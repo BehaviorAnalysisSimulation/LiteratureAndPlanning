@@ -17,6 +17,22 @@ Threads related to behavior analysis, selectionism.
 | Behavioral    | Thorndike, Pavlov, Skinner, Kamin, Rescorla-Wagner | Laws of behavior, experiments, data.                       |
 | Computational | Turing, Klopf, Sutton and Barto                    | Reward/reinforcement learning                              |
 | Neural        | Hebb, then dopamine (???)                          | Structures and mechanisms underlying change and selection. |
+```mermaid
+flowchart LR
+    T["Thorndike 1898<br/>Law of effect"] --> S["Skinner 1938<br/>Operant analysis"]
+    P["Pavlov 1927<br/>Respondent conditioning"] --> RW["Rescorla–Wagner 1972<br/>Discrepancy"]
+    K["Kamin 1968<br/>Blocking"] --> RW
+    TU["Turing 1948, 1950<br/>Pleasure–pain, child machine"] --> KL["Klopf 1972–1988<br/>Hedonistic neuron"]
+    H["Hebb 1949<br/>Coactivity"] --> KL
+    RW --> SB["Sutton & Barto 1981–1998<br/>TD learning"]
+    KL --> SB
+    SB --> SC["Schultz 1997<br/>Dopamine error signal"]
+    S --> D["Donahoe et al. 1993<br/>Unified reinforcement principle"]
+    RW --> D
+    H --> D
+    SC -.->|"confirms"| D
+```
+
 # Behavioral Thread
 
 # Computational Thread
