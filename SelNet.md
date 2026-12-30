@@ -24,7 +24,7 @@ For now, SelNet will be the focus, and the foil for development of the full expe
 
 # Timeline
 
-List of publications directly related to the work of Donahoe, Burgos, and others, on simulation of biobehavioral processes. Calender ordered.
+List of publications directly related to the work of Donahoe, Burgos, and others, on simulation of biobehavioral processes. Calendar ordered.
 
 | Reference                                                                                               | Comment                                                                                                                                                                                                                                                                                                                                                 |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
