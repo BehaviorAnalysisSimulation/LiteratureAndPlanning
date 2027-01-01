@@ -29,7 +29,7 @@ Artificial intelligence has largely implemented the first (rule governed behavio
 
 Behavior analysis has spent roughly ninety years (as of 2026) discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior analytic account rule following is itself contingency shaped.
 
-Machine learning methods have accumulated empirically: components are retained when they improve task performance, whether or not they correspond to processes found in organisms. The resulting systems perform well within specific domains, but lack a unifying account of how behavior is acquired and controlled. Selection networks reverse that criterion: a component is retained only if it is independently established and contributes to reproducing the experimental analysis of behavior.
+AI machine learning methods have accumulated empirically: components are retained when they improve task performance, whether or not they correspond to processes found in organisms. The resulting systems perform well within specific domains, but lack a unifying account of how behavior is acquired and controlled. Selection networks reverse that criterion: a component is retained only if it is independently established and contributes to reproducing the experimental analysis of behavior.
 
 That is, AI generally is trying to get a specific job done. Behavior analysis is generally trying to understand natural behavior at an atomic level in a way that is demonstrably true via prediction and control of behavior ([Skinner (1953), chapter *III: Why Organisms Behave*](../References.md#skinner-1953).
 
