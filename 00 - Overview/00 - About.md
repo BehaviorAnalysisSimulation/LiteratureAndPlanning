@@ -27,7 +27,7 @@ Behavior analysis, and behavior analytic simulations, have taken a different pat
 
 Artificial intelligence has largely implemented the first (rule governed behavior), or substituted low-level mechanisms chosen for engineering convenience. 
 
-Behavior analysis has spent roughly ninety years (as of 2026) discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior analytic account the second is a product of the first.
+Behavior analysis has spent roughly ninety years (as of 2026) discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior analytic account rule following is itself contingency shaped.
 
 Machine learning methods have accumulated empirically: components are retained when they improve task performance, whether or not they correspond to processes found in organisms. The resulting systems perform well within specific domains, but lack a unifying account of how behavior is acquired and controlled. Selection networks reverse that criterion: a component is retained only if it is independently established and contributes to reproducing the experimental analysis of behavior.
 
