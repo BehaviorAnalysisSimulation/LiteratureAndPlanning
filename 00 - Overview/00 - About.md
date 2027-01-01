@@ -27,13 +27,15 @@ Behavior analysis, and behavior analytic simulations, have taken a different pat
 
 Artificial intelligence has largely implemented the first (rule governed behavior), or substituted low-level mechanisms chosen for engineering convenience. 
 
-Behavior analysis has spent ninety years discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior-analytic account the second is a product of the first.
+Behavior analysis has spent roughly ninety years (as of 2026) discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior analytic account the second is a product of the first.
 
 Machine learning methods have accumulated empirically: components are retained when they improve task performance, whether or not they correspond to processes found in organisms. The resulting systems perform well within specific domains, but lack a unifying account of how behavior is acquired and controlled. Selection networks reverse that criterion: a component is retained only if it is independently established and contributes to reproducing the experimental analysis of behavior.
 
 That is, AI generally is trying to get a specific job done. Behavior analysis is generally trying to understand natural behavior at an atomic level in a way that is demonstrably true via prediction and control of behavior ([Skinner (1953), chapter *III: Why Organisms Behave*](../References.md#skinner-1953).
 
-For behavior analysts: "intelligence" is an emergent, in the sense of "it appears as if". Intelligence is a non-technical label for complex, adaptive, patterns of behavior emerging from the ongoing history of interaction with the environment by an organism or organisms. It can be expected that with a complete and accurate enough behavior analytic simulation "intelligent" behavior would emerge from the simulation. Would that be "artificial intelligence"? Maybe technically, but calling it such would raise marketing issues and create confusion. 
+For behavior analysts: "intelligence" is an emergent, in the sense of "it appears as if". Intelligence is a non-technical label for complex, adaptive, patterns of behavior emerging from the ongoing history of interaction with the environment by an organism or organisms. Thus, behavior analysts tend to look at "complex behavior" rather than "intelligence". See [Donahoe and Palmer (1994)](../References.md#donahoe-palmer-1994), which deals with complex behavior in depth without ever appealing to "intelligence" *(as far as I can tell)*.
+
+It can be expected that with a complete and accurate enough behavior analytic simulation "intelligent" behavior would emerge from the simulation. Would that be "artificial intelligence"? Maybe technically, but calling it such would raise marketing issues and create confusion. 
 
 ### Phases
 
