@@ -37,7 +37,7 @@ For behavior analysts: "intelligence" is an emergent, in the sense of "it appear
 
 It can be expected that with a complete and accurate enough behavior analytic simulation "intelligent" behavior would emerge from the simulation. Would that be "artificial intelligence"? Maybe technically, but calling it such would raise marketing issues and create confusion. 
 
-### Phases
+# Phases
 
 There are (more or less) four phases:
 
