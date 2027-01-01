@@ -23,7 +23,7 @@ This project, **Behavior Analysis Simulation (BASim)**, lands on the formal inte
 
 Behavior analysis, and behavior analytic simulations, have taken a different path from AI, even though there is potentially great superficial overlap.
 
-[Turing (1948)](../References.md#turing-1969), [Turing (1950)](../References.md#turing-1950), distinguished **"rules of conduct"** from **"laws of behaviour"**. The laws of behavior were to be discovered by scientific observation of behavior, while the rules of conduct would be enumerated in a process similar to what became known as [Knowledge Engineering](https://en.wikipedia.org/wiki/Knowledge_engineering).  Turing also proposed creating an "unorganized machine" akin to the cerebral cortex of an infant, and educating it in the same way as a one would educate a human baby, via "reward and punishment". Sadly, Turing died in 1954 without every implementing his ideas.
+[Turing (1948)](../References.md#turing-1969), [Turing (1950)](../References.md#turing-1950), distinguished **"rules of conduct"** from **"laws of behaviour"**. The laws of behavior were to be discovered by scientific observation of behavior, while the rules of conduct would be enumerated in a process similar to what became known as [Knowledge Engineering](https://en.wikipedia.org/wiki/Knowledge_engineering).  Turing also proposed creating an "unorganized machine" akin to the cerebral cortex of an infant, and educating it in the same way as a one would educate a human baby, via "reward and punishment". Sadly, Turing died in 1954 without ever implementing his ideas.
 
 Artificial intelligence has largely implemented the first (rule governed behavior), or substituted low-level mechanisms chosen for engineering convenience. 
 
