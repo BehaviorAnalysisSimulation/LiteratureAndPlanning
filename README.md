@@ -1,7 +1,9 @@
 # README
 
 This is the **"README first" page:** Top level intro Markdown formatted page as expected within GitHub and GitLab repositories and subdirectories. Displayed by GitHub/GitLab when viewing repositories and their subdirectories via a browser.
-# Project Purpose
+# Project: Behavior Analysis Simulation (BASim)
+
+### Purpose
 
 As far back as [Skinner, B.F. (1938)](./References.md#skinner-1938) (page 454 in PDF, page 422 in hardcover?), Skinner noted **(emphasis mine)**:
 
