@@ -1,18 +1,37 @@
 # Overview: 00 - About
 
-### The Project
+# The Project: Behavior Analysis Simulation (BASim)
 
 The purpose of the overall project is to develop virtual [in silico organisms](https://en.wikipedia.org/wiki/In_silico) that behave in accord with the observations of behavior analysis as documented in Skinner's work, **JEAB**, JABA, JVB, JOBM, etc.  
 
 This organism could ultimately be used to test "what if" behavioral scenarios as a cheap, fast, convenient way to test out behavior analytic ideas, procedures, etc. It could also be used in teaching and training. 
 
+### Simulation as Formal Interpretation
+
+[Donahoe and Palmer (1989)](../References.md#donahoe-palmer-1989) distinguish to kinds of (purposes for) computer simulations:
+
+1. **Formal interpretation:** Simulations that implement experimental behavior analytic principles as a means of interpreting the implications of the principles for complex behavior.
+2. **Artificial intelligence (AI):** Programs whose output mimics behavior, but whose code does not implement experimental behavior analytic principles.
+
+This project, **Behavior Analysis Simulation (BASim)**, lands on the formal interpretation side.
+
+| Criteria                   | Behavior Analysis Simulation (BASim)                                                                                    | Artificial Intelligence (AI)          |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| What the work is judged by | Agreement with the findings of the experimental analysis of behavior.                                                   | Task performance                      |
+| What a component must show | Independently established and needed for a behavioral result.                                                           | That it improves results task results |
+| What success looks like    | An organism whose data match the published literature, and which accurately predicts the behavior of natural organisms. | A capable product                     |
+
+
+### Phases
+
 There are (more or less) four phases:
+
 1. Informal working literature review: existing [SelNet](../SelNet.md) literature (mostly by [José Burgos](./00%20-%20About.md#jose-burgos)); what's been done/not done; limitations of the purely selectionist simulations; behavioral neuroscience mapping critical "load bearing" neuroscience structure/function to behavior analytic processes, etc. See [Reality Check](./00%20-%20About.md#reality-check) below.
 2. Create a software environment for defining organisms, experimental procedures, running experiments, analyzing data. Issues here will be how to simulate the required "load bearing" neural processes efficiently on an affordable computer system (i.e., Apple silicon).
 3. Replicate the existing [SelNet](../SelNet.md) experiments by Donahoe, Burgos, and others. These will be in [JEAB (Wiley)](https://onlinelibrary.wiley.com/journal/19383711) and in [Behavioural Processes (Elsevier)](https://www.sciencedirect.com/journal/behavioural-processes).
 4. Everything else 😂. This includes evolving the system to replicate all the behaviors that SelNet *apparently* cannot address (see [Reality Check](./00%20-%20About.md#reality-check), below).
 
-### This Document Set
+# This Document Set
 
 1. **Working notes:** They in some way represent my current and changing knowledge regarding topics related to the project. They will probably often be somewhat incomplete, inconsistent, incorrect, speculative. 
 2. **General starting point:** I will try to provide enough information to allow folks from all of the required domains to get a sense of what this project is doing, and to provide them a foothold. See [Interdisciplinary](./00%20-%20About.md#interdisciplinary), below.
