@@ -5,22 +5,35 @@
 The purpose of the overall project is to develop virtual [in silico organisms](https://en.wikipedia.org/wiki/In_silico) that behave in accord with the observations of behavior analysis as documented in Skinner's work, **JEAB**, JABA, JVB, JOBM, etc.  
 
 This organism could ultimately be used to test "what if" behavioral scenarios as a cheap, fast, convenient way to test out behavior analytic ideas, procedures, etc. It could also be used in teaching and training. 
-
 ### Simulation as Formal Interpretation
 
-[Donahoe and Palmer (1989)](../References.md#donahoe-palmer-1989) distinguish to kinds of (purposes for) computer simulations:
+[Donahoe and Palmer (1989)](../References.md#donahoe-palmer-1989) distinguish to kinds of (purposes for) computer simulations from a behavior analytic viewpoint:
 
 1. **Formal interpretation:** Simulations that implement experimental behavior analytic principles as a means of interpreting the implications of the principles for complex behavior.
 2. **Artificial intelligence (AI):** Programs whose output mimics behavior, but whose code does not implement experimental behavior analytic principles.
 
 This project, **Behavior Analysis Simulation (BASim)**, lands on the formal interpretation side.
 
-| Criteria                   | Behavior Analysis Simulation (BASim)                                                                                    | Artificial Intelligence (AI)          |
-| -------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| What the work is judged by | Agreement with the findings of the experimental analysis of behavior.                                                   | Task performance                      |
-| What a component must show | Independently established and needed for a behavioral result.                                                           | That it improves results task results |
-| What success looks like    | An organism whose data match the published literature, and which accurately predicts the behavior of natural organisms. | A capable product                     |
+| Criteria                   | Behavior Analysis Simulation (BASim)                                                                                                                  | Artificial Intelligence (AI)          |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| What the work is judged by | Agreement with the findings of the experimental analysis of behavior.                                                                                 | Task performance                      |
+| What a component must show | Independently established and needed for a behavioral result.                                                                                         | That it improves results task results |
+| What success looks like    | An organism whose data match the published literature, and which accurately predicts the behavior of natural organisms in corresponding environments. | A capable product                     |
+### The difference
 
+Behavior analysis, and behavior analytic simulations, have taken a different path from AI, even though there is potentially great superficial overlap.
+
+[Turing (1948)](../References.md#turing-1969), [Turing (1950)](../References.md#turing-1950), distinguished **"rules of conduct"** from **"laws of behaviour"**. The laws of behavior were to be discovered by scientific observation of behavior, while the rules of conduct would be enumerated in a process similar to what became known as [Knowledge Engineering](https://en.wikipedia.org/wiki/Knowledge_engineering).  Turing also proposed creating an "unorganized machine" akin to the cerebral cortex of an infant, and educating it in the same way as a one would educate a human baby, via "reward and punishment".
+
+Artificial intelligence has largely implemented the first (rule governed behavior), or substituted low-level mechanisms chosen for engineering convenience. 
+
+Behavior analysis has spent ninety years discovering the second (laws of behavior). A simulated organism built from those laws should produce both behavior shaped by contingencies and rule-governed behavior, because in the behavior-analytic account the second is a product of the first.
+
+Machine learning methods have accumulated empirically: components are retained when they improve task performance, whether or not they correspond to processes found in organisms. The resulting systems perform well within specific domains, but lack a unifying account of how behavior is acquired and controlled. Selection networks reverse that criterion: a component is retained only if it is independently established and contributes to reproducing the experimental analysis of behavior.
+
+That is, AI generally is trying to get a specific job done. Behavior analysis is generally trying to understand natural behavior at an atomic level in a way that is demonstrably true via prediction and control of behavior ([Skinner (1953), chapter *III: Why Organisms Behave*](../References.md#skinner-1953).
+
+For behavior analysts: "intelligence" is an emergent, in the sense of "it appears as if". Intelligence is a non-technical label for complex, adaptive, patterns of behavior emerging from the ongoing history of interaction with the environment by an organism or organisms. It can be expected that with a complete and accurate enough behavior analytic simulation "intelligent" behavior would emerge from the simulation. Would that be "artificial intelligence"? Maybe technically, but calling it such would raise marketing issues and create confusion. 
 
 ### Phases
 
